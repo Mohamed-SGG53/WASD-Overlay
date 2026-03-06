@@ -4,6 +4,8 @@
 
 هذا البرنامج عبارة عن **Overlay لعرض أزرار WASD، Space، LMB، RMB** على الشاشة، مستوحى من مود **Keystrokes في لعبة Minecraft Java Edition** 🎮.
 
+<img width="212" height="238" alt="image" src="https://github.com/user-attachments/assets/f1f5f859-d5e3-4d42-acc2-7f64a195b5eb" />
+
 ### ✨ المميزات:
 
 * 🎨 دعم **أكثر من Theme** لتغيير ألوان الأزرار والحروف بسهولة.
@@ -39,6 +41,8 @@
 ## 🇬🇧 English
 
 This program is an **Overlay that displays WASD, Space, LMB, RMB** keys on the screen, inspired by the **Keystrokes mod in Minecraft Java Edition** 🎮.
+
+<img width="212" height="238" alt="image" src="https://github.com/user-attachments/assets/f1f5f859-d5e3-4d42-acc2-7f64a195b5eb" />
 
 ### ✨ Features:
 
