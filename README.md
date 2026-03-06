@@ -22,7 +22,7 @@
   * 9 - أعلى اليمين
 
 * ⚡ واجهة سهلة الاستخدام وخفيفة على المعالج والرامات.
-* 🪟 تم تحويل البرنامج إلى **EXE باستخدام PyInstaller** لتشغيله مباشرة على Windows بدون الحاجة لتثبيت Python.
+*  تم تحويل البرنامج إلى **EXE باستخدام PyInstaller** لتشغيله مباشرة على Windows بدون الحاجة لتثبيت Python.
 
 ### 📌 الملاحظات:
 
@@ -58,7 +58,7 @@ This program is an **Overlay that displays WASD, Space, LMB, RMB** keys on the s
   * 9 - Top Right
 
 * ⚡ **User-friendly interface**, lightweight on CPU and RAM.
-* 🪟 The program is **converted to EXE using PyInstaller** for direct execution on Windows without installing Python.
+*  The program is **converted to EXE using PyInstaller** for direct execution on Windows without installing Python.
 
 ### 📌 Notes:
 
